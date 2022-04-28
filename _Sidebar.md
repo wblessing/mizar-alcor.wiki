@@ -1,2 +1,2 @@
 - [Home](https://github.com/wblessing/mizar-alcor/wiki)
-- [Interview](https://github.com/wblessing/mizar-alcor/wiki/Interview)
+- [Java Topics](https://github.com/wblessing/mizar-alcor/wiki/Java-topics)
