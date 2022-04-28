@@ -1,4 +1,4 @@
-### Interview Prep
+### Java Topics
 
 - [General Java](docs/prep/general.pdf 'ALT TEXT')
 - [Frameworks](docs/prep/java-frameworks.pdf 'ALT TEXT')
