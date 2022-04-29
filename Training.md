@@ -1,5 +1,3 @@
-### Training
-
 - [React JS](https://react-tutorial.app/app.html)
 - [Learn JS](https://learnjavascript.online/app.html)
 - [Flashcards](https://flash.learnjavascript.online/home)
