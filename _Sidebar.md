@@ -1,3 +1,3 @@
 - [Home](https://github.com/wblessing/mizar-alcor/wiki)
-- [Java](https://github.com/wblessing/mizar-alcor/wiki/Java-topics)
 - [Training](https://github.com/wblessing/mizar-alcor/wiki/Training)
+- [Java](https://github.com/wblessing/mizar-alcor/wiki/Java-topics)
