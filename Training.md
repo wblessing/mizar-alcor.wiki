@@ -6,6 +6,6 @@
 - [Wes Bos](https://courses.wesbos.com/account)
 - [Ryan Chenkie](https://courses.reactsecurity.io/products/home)
 - [Swashbuckler](https://blog.jimmydc.com/)
-- [James Quick]()
+- [James Quick](https://www.jamesqquick.com/)
 - [CSS Flexbox](https://courses.kevinpowell.co/view/courses/flexbox-simplified/704946-introduction/2142508-welcome-to-the-course)
 - [CSS Grid](https://cssgrid.io/)
