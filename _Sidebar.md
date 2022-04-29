@@ -1,4 +1,4 @@
 - [Home](https://github.com/wblessing/mizar-alcor/wiki)
-- [Training](https://github.com/wblessing/mizar-alcor/wiki/Training)
+- [Training](https://github.com/wblessing/mizar-alcor/wiki/training)
 - [Java](https://github.com/wblessing/mizar-alcor/wiki/java)
 - [Readme](https://github.com/wblessing/mizar-alcor#readme)
