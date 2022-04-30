@@ -1,4 +1,4 @@
--[Auth0](https://manage.auth0.com/dashboard)
--[Netlify](https://app.netlify.com/teams)
--[Mongo](https://cloud.mongodb.com)
--[Fauna](https://dashboard.fauna.com/)
+- [Auth0](https://manage.auth0.com/dashboard)
+- [Netlify](https://app.netlify.com/teams)
+- [Mongo](https://cloud.mongodb.com)
+- [Fauna](https://dashboard.fauna.com/)
