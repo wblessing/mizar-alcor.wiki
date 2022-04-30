@@ -1,6 +1,5 @@
 - [React JS](https://react-tutorial.app/app.html)
 - [Learn JS](https://learnjavascript.online/app.html)
-- [Flashcards](https://flash.learnjavascript.online/home)
 - [Pluralsight](https://app.pluralsight.com/library/)
 - [Kevin Powell](https://courses.kevinpowell.co/products/home)
 - [Wes Bos](https://courses.wesbos.com/account)
