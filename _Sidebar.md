@@ -1,4 +1,5 @@
 - [Home](https://github.com/wblessing/mizar-alcor/wiki)
+- [Jamstack](https://github.com/wblessing/mizar-alcor/wiki/jamstack)
 - [Virtual](https://github.com/wblessing/mizar-alcor/wiki/virtual)
 - [Training](https://github.com/wblessing/mizar-alcor/wiki/training)
 - [Java](https://github.com/wblessing/mizar-alcor/wiki/java)
